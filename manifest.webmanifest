@@ -1,0 +1,32 @@
+{
+  "name": "캠퍼스! 오늘, 어디로 갈까?",
+  "short_name": "어디로 갈까",
+  "description": "명지전문대학 캠퍼스 시설 안내 — 지도, 층별 도면, 360° 사진, 현장 조사 장소 정보",
+  "lang": "ko",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
