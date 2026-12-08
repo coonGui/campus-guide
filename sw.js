@@ -1,6 +1,6 @@
 /* 오늘, 어디로 갈까? — 서비스 워커(앱 파일을 휴대폰에 담아 두는 일꾼)
  * 만든 곳: tools/patch_stage11_pwa.py (이 파일을 고치지 말고 템플릿 tools/pwa/sw.template.js를 고친 뒤 다시 만든다)
- * 버전: 6cfe67ef93ff0202  (index.html sha256 앞 16자리 6cfe67ef93ff0202)
+ * 버전: 430aa7186ccddf32  (index.html sha256 앞 16자리 430aa7186ccddf32)
  *
  * 하는 일
  * 1) 처음 설치할 때 index.html·manifest·아이콘을 'oneul-app-<버전>' 저장소에 담는다.
@@ -11,7 +11,7 @@
  * 4) 다른 주소(VWorld 지도 배경 등)는 건드리지 않는다 → 그 요청은 평소처럼 인터넷으로 간다(오프라인이면 안 뜸).
  */
 'use strict';
-const VERSION = '6cfe67ef93ff0202';
+const VERSION = '430aa7186ccddf32';
 const PREFIX = 'oneul-app-';
 const CACHE = PREFIX + VERSION;
 const SCOPE = self.registration.scope;               // 예: https://coongui.github.io/campus-guide/
